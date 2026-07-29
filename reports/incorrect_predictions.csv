@@ -1,0 +1,15 @@
+,customer_age,income,purchase_amount,number_of_purchases,customer_lifetime_value,Actual,Predicted
+70,23,74268,207,2,3443,Medium Value,High Value
+44,38,118018,304,14,1091,Low Value,Medium Value
+39,69,83335,122,8,3224,Low Value,High Value
+80,31,139324,303,17,2844,Low Value,High Value
+18,19,32666,268,16,4215,Medium Value,High Value
+30,66,72256,161,16,3869,Low Value,High Value
+73,46,38141,333,1,1570,Medium Value,Low Value
+33,45,55222,383,1,1248,Medium Value,Low Value
+90,62,129225,106,1,2579,Low Value,High Value
+4,60,22568,137,7,2637,Medium Value,High Value
+76,61,91910,193,19,3247,Low Value,High Value
+77,51,76044,132,4,4349,High Value,Low Value
+12,41,107538,292,11,1941,High Value,Medium Value
+31,44,109135,472,16,674,Medium Value,Low Value
